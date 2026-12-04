@@ -2,8 +2,8 @@ import time
 import unit
 from m5stack import btnA, btnB, btnC, speaker
 import config
-from graphics import DisplayUI
-from network_mgr import NetworkManager
+from Graphics import DisplayUI
+from Network import NetworkManager
 
 MODE_SLEEP = 0
 MODE_STUDY_WORK = 1
